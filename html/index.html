@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Blog Café</title>
+	<link rel="stylesheet" href="css/normalize.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=PT+Sans:ital,wght@0,400;1,700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+
+	<header class="header">
+
+		<div class="contenedor">
+			<div class="barra">
+				<a class="logo" href="index.html">
+
+<!-- en este h1 agregamos más de una clase pues agregamos class universales -->
+
+					<h1 class="logo__nombre no-margin centrar-texto">Blog<span class="logo__bold">DeCafé<span/></h1>
+				</a>
+				<nav class="navegacion">
+					<a href="nosotros.html" class="navegacion__enlace">Nosotros</a>
+					<a href="cursos.html" class="navegacion__enlace">Cursos</a>
+					<a href="contacto.html" class="navegacion__enlace">Contacto</a>
+					
+				</nav>
+					
+			</div>
+		</div>
+
+		<div class="header__texto"> 
+<!-- esta class lleva doble guión bajo pues pertenece al class del bloque padre -->
+			<h2 class="no-margin"> 
+<!-- esta class es por que la definimos en la parte de universal css -->
+				Blog de café
+			</h2>
+			<p class="no-margin">
+				aprende de los expertos con las mejores recetas
+			</p>
+			
+		</div>	
+
+	</header>
+
+	<div class="contenedor contenido-principal">
+
+<!-- Utilizamos main pues es una etiqueta semántica introducida en HTML5 que se utiliza para definir la sección principal o
+ el contenido principal de una página web. -->
+		<main class="blog">
+
+			<h3>
+				Nuestro Blog
+			</h3>
+
+
+
+<!--==================================================================
+                  Contenido principal
+======================================================================-->
+
+<!-- la etiqueta article se coloca pues es comúnmente utilizada para marcar artículos, noticias, publicaciones de blog, historias, reseñas, 
+comentarios y otros tipos de contenido editorial que pueden vivir por sí mismos. -->
+			<article class="entrada">
+				<div class="entrada__imagen"> <!-- se coloca un div dentro de el main pues es más practico con las imagenes -->
+					<img src="img/blog1.jpg" alt="imagen blog">
+				</div>
+				<div class="entrada__contenido">
+					<h4 class="no-margin">
+						Tipos de Grano de Café
+					</h4>
+					<p>
+						Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+						tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+						quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+						consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+						cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+						proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+					</p>
+					<a href="entrada.html" class="boton boton--primario"> Leer entrada</a>
+					
+				</div>
+			</article>
+
+			<article class="entrada">
+				<div class="entrada__imagen"> <!-- se coloca un div dentro de el main pues es más practico con las imagenes -->
+					<img src="img/blog2.jpg" alt="imagen blog">
+				</div>
+				<div class="entrada__contenido">
+					<h4 class="no-margin">
+						Tres recetas de café
+					</h4>
+					<p>
+						Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+						tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+						quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+						consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+						cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+						proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+					</p>
+					<a href="entrada.html" class="boton boton--primario"> Leer entrada</a>
+					
+				</div>
+			</article>
+
+			<article class="entrada">
+				<div class="entrada__imagen"> <!-- se coloca un div dentro de el main pues es más practico con las imagenes -->
+					<img src="img/blog3.jpg" alt="imagen blog">
+				</div>
+				<div class="entrada__contenido">
+					<h4 class="no-margin">
+						Beneficios del café
+					</h4>
+					<p>
+						Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+						tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+						quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+						consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+						cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+						proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+					</p>
+					<a href="entrada.html" class="boton boton--primario"> Leer entrada</a>
+					
+				</div>
+			</article>
+			
+		</main>
+
+		<!--=================================================================
+                   apartado verticar (Línea)
+			===============================================================-->
+
+<!-- utilizamos aside pues se utiliza para marcar contenido relacionado o complementario en una página web. Su función principal es proporcionar información que está relacionada con el contenido principal de la página, pero que se considera secundaria o de apoyo.  -->
+		<aside class="sidebar">
+			<h3>
+				Cursos y Talleres
+			</h3>
+
+<!-- Ul quiere decir lista no ordenada
+La etiqueta <ul> se combina generalmente con las etiquetas <li> (List Item), que representan los elementos individuales de la lista dentro de la lista desordenada. Cada elemento de la lista se muestra con un marcador de viñeta o un símbolo similar por defecto, aunque el estilo se puede personalizar mediante CSS. -->
+			<ul class="cursos no-padding">
+				<li class="widget-curso">
+					<h4 class="no-margin">
+						extracción de café
+					</h4>
+					<p class="widget-curso__label">
+						Precio:
+						<span class="widget-curso__info">Gratis</span>
+					</p>
+					<p class="widget-curso__label">
+						Cupo:
+						<span class="widget-curso__info">20</span>
+					</p>
+					<a href="entrada.html" class="boton boton--secundario">Más Información</a>
+					
+				</li>
+				<li class="widget-curso">
+					<h4 class="no-margin">
+						recetas de café principiantes
+					</h4>
+					<p class="widget-curso__label">
+						Precio:
+						<span class="widget-curso__info">Gratis</span>
+					</p>
+					<p class="widget-curso__label">
+						Cupo:
+						<span class="widget-curso__info">20</span>
+					</p>
+					<a href="entrada.html" class="boton boton--secundario">Más Información</a>
+					
+				</li>
+				
+				
+			</ul>
+				
+		</aside>
+		
+	</div>
+
+
+<!-- aqui reutilizamos código gracias a BEM -->
+	<footer class="footer">
+		<div class="contenedor">
+			<div class="barra">
+				<a class="logo" href="index.html">
+					<h1 class="logo__nombre no-margin centrar-texto">Blog<span class="logo__bold">DeCafé<span/></h1>
+				</a>
+				<nav class="navegacion">
+					<a href="nosotros.html" class="navegacion__enlace">Nosotros</a>
+					<a href="cursos.html" class="navegacion__enlace">Cursos</a>
+					<a href="contacto.html" class="navegacion__enlace">Contacto</a>
+					
+				</nav>
+					
+			</div>
+			
+		</div>
+
+	</footer>2
+
+
+
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
